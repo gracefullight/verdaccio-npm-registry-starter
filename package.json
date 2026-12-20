@@ -5,7 +5,7 @@
     "type": "git",
     "url": "https://github.com/gracefullight/private-repository-starter.git"
   },
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "prepare": "husky install",
     "dev": "tsx src/index.ts",
